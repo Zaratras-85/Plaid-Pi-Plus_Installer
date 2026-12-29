@@ -1,4 +1,4 @@
-# PlaidPi+_Extensions
+# PlaidPi-Plus_Installer
 
 ## Ich besitze grade nur ein Orange Pi 5 Plus 16GB_RAM/ 256GB_eMMC. Ich kann nicht versprechen das meine Tutorials auch für Orange Pi 5/5B funktionieren.
 ## Right now, I only own an Orange Pi 5 Plus with 16GB_RAM / 256GB_eMMC storage. I cannot guarantee that my tutorials will also work for the Orange Pi 5/5B.
