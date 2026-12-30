@@ -1,4 +1,4 @@
-# PlaidPi-Plus_Installer
+# Plaid-Pi-Plus_Installer
 
 
 ## Deutsch
