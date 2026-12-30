@@ -40,7 +40,7 @@
 
    + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (OS Buggy 12.2026)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Recommended)
-   + **arm64 Linux native, should also work for Raspberry Pi platformn**
+   + **arm64 Linux native, should also work for Raspberry Pi platform**
 
      * DevolutionX open source engine requires 'libsdl2-image-2.0-0'.
        ```bash
