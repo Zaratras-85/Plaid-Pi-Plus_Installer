@@ -45,7 +45,11 @@
   ```bash
   update-desktop-database ~/.local/share/applications/
   ```
-- Aufräumen, fertig!
+- Um später Monnlight-Qt upzudaten
+  ```bash
+  cd ~/moonlight-qt && git pull && git submodule update --init --recursive && qmake6 moonlight-qt.pro && make release -j$(nproc) && sudo install -m 755 app/release/moonlight /usr/local/bin/moonlight
+  ```
+- Stattdeßen aufräumen, fertig!
   ```bash
   sudo rm -r ~/moonlight-qt
   ```
@@ -94,7 +98,11 @@
   ```bash
   update-desktop-database ~/.local/share/applications/
   ```
-- Tidy up, done!
+- To update Moonlight-Qt later
+  ```bash
+  cd ~/moonlight-qt && git pull && git submodule update --init --recursive && qmake6 moonlight-qt.pro && make release -j$(nproc) && sudo install -m 755 app/release/moonlight /usr/local/bin/moonlight
+  ```
+- Tidy up instead, done!
   ```bash
   sudo rm -r ~/moonlight-qt
   ```
