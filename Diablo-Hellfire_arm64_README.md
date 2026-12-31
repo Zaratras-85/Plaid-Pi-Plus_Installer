@@ -12,7 +12,7 @@
 
      * DevolutionX Open Source Engine erfordert 'libsdl2-image-2.0-0'.
        ```bash
-       sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
+       sudo apt install libsdl2-image-2.0-0 -y
        ```
      * Starte entweder den **bash-installer** -> installiert 'Diablo - Helldire'
        ```bash
@@ -46,7 +46,7 @@
 
      * DevolutionX open source engine requires 'libsdl2-image-2.0-0'.
        ```bash
-       sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
+       sudo apt install libsdl2-image-2.0-0 -y
        ```
      * Either start the **bash-installer** -> installs 'Diablo - Helldire'
        ```bash
