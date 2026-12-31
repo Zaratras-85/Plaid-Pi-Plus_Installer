@@ -28,7 +28,9 @@
        ```
      * Lutris v0.5.22 setzt die Syntax zu 7z falsch, da er veraltet ist.
        ```bash
+       mkdir -p /home/BENUTZER-NAME/.local/share/lutris/runtime/p7zip
        ln -s /usr/bin/7z /home/BENUTZER-NAME/.local/share/lutris/runtime/p7zip/7z
+       chown -R BENUTZER-NAME:BENUTZER-NAME /home/BENUTZER-NAME/.local/share/lutris
        ```
      * Downloade **[Diablo-Hellfire_arm64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/edit/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** & in Lutris ausführen.
      * Genieße 'Diablo-Hellfire_arm64'.
@@ -60,7 +62,9 @@
        ```
      * Lutris v0.5.22 uses incorrect syntax for 7z, as it is outdated.
        ```bash
+       mkdir -p /home/YOUR-USERNAME/.local/share/lutris/runtime/p7zip
        ln -s /usr/bin/7z /home/YOUR-USERNAME/.local/share/lutris/runtime/p7zip/7z
+       chown -R YOUR-USERNAME:YOUR-USERNAME /home/YOUR-USERNAME/.local/share/lutris
        ```
      * Download & run **[Diablo-Hellfire_arm64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/edit/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris.
      * Enjoy 'Diablo-Hellfire_arm64'.
