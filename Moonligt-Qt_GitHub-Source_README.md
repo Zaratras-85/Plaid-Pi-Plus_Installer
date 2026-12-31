@@ -22,6 +22,8 @@
 - Moonlight-Qt auf System installieren
   ```bash
   sudo install -m 755 ~/moonlight-qt/app/moonlight /usr/local/bin/moonlight
+  ```
+  ```bash
   sudo cp -r ~/moonlight-qt/app/moonlight_wix.png /usr/share/icons/hicolor/64x64/apps
   ```
 - Startmenü-Eintrag erzeugen
@@ -69,6 +71,8 @@
 - Install Moonlight-Qt on the system
   ```bash
   sudo install -m 755 ~/moonlight-qt/app/moonlight /usr/local/bin/moonlight
+  ```
+  ```bash
   sudo cp -r ~/moonlight-qt/app/moonlight_wix.png /usr/share/icons/hicolor/64x64/apps
   ```
 - Create Start menu entry
