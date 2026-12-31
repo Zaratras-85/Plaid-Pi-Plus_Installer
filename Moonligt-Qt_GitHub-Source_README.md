@@ -1,5 +1,5 @@
-# Moonlight-Qt von GitHub kompilieren:
-# Diablo-Hellfire_arm64 dependencies:
+# Moonlight-Qt von GitHub-Source kompilieren:
+# Compiling Moonlight-Qt from GitHub-Source:
 
 
 ### Deutsch
@@ -14,7 +14,6 @@
   cd moonlight-qt
   git submodule update --init --recursive
   ```
-
 - Kompilieren
   ```bash
   qmake6 moonlight-qt.pro
@@ -28,7 +27,8 @@
 - Startmenü-Eintrag erzeugen
   ```bash
   mkdir -p ~/.local/share/applications
-  
+  ```
+  ```bash
   cat <<EOF > ~/.local/share/applications/moonlight.desktop
   [Desktop Entry]
   Type=Application
@@ -39,7 +39,8 @@
   Terminal=false
   Categories=Game;Network;
   EOF
-  
+  ```
+  ```bash
   update-desktop-database ~/.local/share/applications/
   ```
 - Aufräumen
