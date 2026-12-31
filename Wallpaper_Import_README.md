@@ -13,7 +13,7 @@
 
 ### English
 
-- Starte 'bash-installer'
+- Start the 'bash-installer'
   ```bash
   sudo curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Plaid-Pi-Plus_Installer/main/Wallpapers/Wallpaper_installer_all.sh | bash
   ```
