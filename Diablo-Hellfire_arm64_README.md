@@ -24,7 +24,7 @@
        ```
      * oder 'Diablo-Hellfire' mit Lutris 0.5.22 intallieren.
        ```bash
-       sudo apt install lutris -y
+       sudo apt install lutris libsdl2-image-2.0-0 -y
        ```
      * Lutris v0.5.22 setzt die Syntax zu 7z falsch, da er veraltet ist. 'BENUTZER-NAME' anpassen & in Terminal einfügen.
        ```bash
@@ -58,7 +58,7 @@
        ``` 
      * or install 'Diablo-Hellfire' with Lutris 0.5.22.
        ```bash
-       sudo apt install lutris -y
+       sudo apt install lutris libsdl2-image-2.0-0 -y
        ```
      * Lutris v0.5.22 uses incorrect syntax for 7z, as it is outdated. Adjust 'USER-NAME' and paste into the terminal.
        ```bash
