@@ -87,7 +87,7 @@
   cat <<EOF > ~/.local/share/applications/moonlight.desktop
   [Desktop Entry]
   Type=Application
-  Name=Moonlight
+  Name=Moonlight-Qt
   Comment=GameStream Client
   Exec=/usr/local/bin/moonlight
   Icon=$usr/share/icons/hicolor/64x64/apps/moonlight_wix.png
